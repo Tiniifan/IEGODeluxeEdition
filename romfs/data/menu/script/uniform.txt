@@ -1,0 +1,2442 @@
+GetEquivalentUniform($param0, $param1)
+{
+	$local1 = $param1 == 0;
+	if not $local1 goto "@NOT_GO@";
+	return $param0;
+
+"@NOT_GO@":
+	$local1 = $param1 == 1;
+	if not $local1 goto "@NOT_CS@";
+
+	$local1 = $param0 == 1;
+	if not $local1 goto "@CS_2@";
+	return 201; // Raimon -> Les Sherwinds
+"@CS_2@":
+	$local1 = $param0 == 2;
+	if not $local1 goto "@CS_3@";
+	return 202; // Chevalier noirs -> Protocole Omega
+"@CS_3@":
+	$local1 = $param0 == 3;
+	if not $local1 goto "@CS_4@";
+	return 204; // Surdouées -> Bande de cerf blanc
+"@CS_4@":
+	$local1 = $param0 == 4;
+	if not $local1 goto "@CS_5@";
+	return 205; // Voie lactée -> Protocole Omega 3.0
+"@CS_5@":
+	$local1 = $param0 == 5;
+	if not $local1 goto "@CS_6@";
+	return 207; // Foie toute puissante -> Zanark Domination
+"@CS_6@":
+	$local1 = $param0 == 6;
+	if not $local1 goto "@CS_7@";
+	return 208; // Royal Academy Go -> Excellence
+"@CS_7@":
+	$local1 = $param0 == 7;
+	if not $local1 goto "@CS_8@";
+	return 210; // Baie des pirates -> Zan
+"@CS_8@":
+	$local1 = $param0 == 8;
+	if not $local1 goto "@CS_10@";
+	return 211; // Mer lunaire -> Gihl
+"@CS_10@":
+	$local1 = $param0 == 10;
+	if not $local1 goto "@CS_11@";
+	return 212; // Alpin Go -> Gahl
+"@CS_11@":
+	$local1 = $param0 == 11;
+	if not $local1 goto "@CS_12@";
+	return 213; // Kirkwood -> Ragna
+"@CS_12@":
+	$local1 = $param0 == 12;
+	if not $local1 goto "@CS_14@";
+	return 214; // Mirage -> Enfants sauvages
+"@CS_14@":
+	$local1 = $param0 == 14;
+	if not $local1 goto "@CS_15@";
+	return 215; // Universel -> Traquers nocturnes
+"@CS_15@":
+	$local1 = $param0 == 15;
+	if not $local1 goto "@CS_16@";
+	return 216; // Mont olympe -> Enfants de la nuit
+"@CS_16@":
+	$local1 = $param0 == 16;
+	if not $local1 goto "@CS_17@";
+	return 217; // Alliance du dragon -> Inazuma japon évolution
+"@CS_17@":
+	$local1 = $param0 == 17;
+	if not $local1 goto "@CS_18@";
+	return 218; // Lumière éternelle -> Roses du désespoir
+"@CS_18@":
+	$local1 = $param0 == 18;
+	if not $local1 goto "@CS_19@";
+	return 222; // Ombre ancestral -> Genesis
+"@CS_19@":
+	$local1 = $param0 == 19;
+	if not $local1 goto "@CS_20@";
+	return 221; // Zero -> Néo inazuma japon
+"@CS_20@":
+	$local1 = $param0 == 20;
+	if not $local1 goto "@CS_21@";
+	return 219; // Réserve Raimon -> Raimon OG
+"@CS_21@":
+	$local1 = $param0 == 21;
+	if not $local1 goto "@CS_22@";
+	return 251; // Age d'or -> Maillot de mer
+"@CS_22@":
+	$local1 = $param0 == 22;
+	if not $local1 goto "@CS_23@";
+	return 252; // Ultramegatetra -> Maillot tonghanéen
+"@CS_23@":
+	$local1 = $param0 == 23;
+	if not $local1 goto "@CS_101@";
+	return 253; // KFT -> Maillot sophistiqué
+"@CS_101@":
+	$local1 = $param0 == 101;
+	if not $local1 goto "@CS_102@";
+	return 254; // Eclair -> Maillot chic
+"@CS_102@":
+	$local1 = $param0 == 102;
+	if not $local1 goto "@CS_103@";
+	return 255; // Méditation -> Maillot de soldat
+"@CS_103@":
+	$local1 = $param0 == 103;
+	if not $local1 goto "@CS_104@";
+	return 256; // Coup de vent -> Maillot Shisengumi
+"@CS_104@":
+	$local1 = $param0 == 104;
+	if not $local1 goto "@CS_105@";
+	return 257; // Verdure -> Maillot de noble
+"@CS_105@":
+	$local1 = $param0 == 105;
+	if not $local1 goto "@CS_106@";
+	return 258; // Ardent -> Maillot de paysan
+"@CS_106@":
+	$local1 = $param0 == 106;
+	if not $local1 goto "@CS_107@";
+	return 259; // Maillot des plaines -> Maillot d'aristocrate
+"@CS_107@":
+	$local1 = $param0 == 107;
+	if not $local1 goto "@CS_108@";
+	return 260; // Maillot mal absolu -> Maillot d'armure
+"@CS_108@":
+	$local1 = $param0 == 108;
+	if not $local1 goto "@CS_109@";
+	return 261; // Maillot de star -> Maillot de l'est
+"@CS_109@":
+	$local1 = $param0 == 109;
+	if not $local1 goto "@CS_110@";
+	return 262; // Maillot branché -> Maillot forteresse
+"@CS_110@":
+	$local1 = $param0 == 110;
+	if not $local1 goto "@CS_111@";
+	return 263; // Maillot rayé -> Maillot algorithmes
+"@CS_111@":
+	$local1 = $param0 == 111;
+	if not $local1 goto "@DEFAULT@";
+	return 264; // Maillot de la gloire -> Maillot binaire
+
+"@NOT_CS@":
+	$local1 = $param1 == 2;
+	if not $local1 goto "@DEFAULT@";
+
+	$local1 = $param0 == 1;
+	if not $local1 goto "@G_2@";
+	return 220; // Raimon -> Onze Terrestre
+"@G_2@":
+	$local1 = $param0 == 2;
+	if not $local1 goto "@G_3@";
+	return 302; // Chevalier noirs -> Dragon de feu Go
+"@G_3@":
+	$local1 = $param0 == 3;
+	if not $local1 goto "@G_4@";
+	return 303; // Surdouées -> Big Waves
+"@G_4@":
+	$local1 = $param0 == 4;
+	if not $local1 goto "@G_5@";
+	return 304; // Voie lactée -> Sabres du désert
+"@G_5@":
+	$local1 = $param0 == 5;
+	if not $local1 goto "@G_6@";
+	return 305; // Foie toute puissante -> Tigres de thailande
+"@G_6@":
+	$local1 = $param0 == 6;
+	if not $local1 goto "@G_7@";
+	return 306; // Royal Academy Go -> Loups d'Ouzbékistan
+"@G_7@":
+	$local1 = $param0 == 7;
+	if not $local1 goto "@G_8@";
+	return 307; // Baie des pirates -> Rébellion Japon
+"@G_8@":
+	$local1 = $param0 == 8;
+	if not $local1 goto "@G_10@";
+	return 308; // Mer lunaire -> Onze de Sillica
+"@G_10@":
+	$local1 = $param0 == 10;
+	if not $local1 goto "@G_11@";
+	return 309; // Alpin Go -> Onze de Naiadi
+"@G_11@":
+	$local1 = $param0 == 11;
+	if not $local1 goto "@G_12@";
+	return 310; // Kirkwood -> Onze Magmavia
+"@G_12@":
+	$local1 = $param0 == 12;
+	if not $local1 goto "@G_14@";
+	return 311; // Mirage -> Onze de Fertilia
+"@G_14@":
+	$local1 = $param0 == 14;
+	if not $local1 goto "@G_15@";
+	return 312; // Universel -> Falam medius
+"@G_15@":
+	$local1 = $param0 == 15;
+	if not $local1 goto "@G_16@";
+	return 313; // Mont olympe -> Armada Ixar
+"@G_16@":
+	$local1 = $param0 == 16;
+	if not $local1 goto "@G_17@";
+	return 314; // Alliance du dragon -> Big Bang
+"@G_17@":
+	$local1 = $param0 == 17;
+	if not $local1 goto "@G_18@";
+	return 315; // Lumière éternelle -> Supernova
+"@G_18@":
+	$local1 = $param0 == 18;
+	if not $local1 goto "@G_19@";
+	return 316; // Ombre ancestral -> Paladin stellaires
+"@G_19@":
+	$local1 = $param0 == 19;
+	if not $local1 goto "@G_20@";
+	return 317; // Zero -> Zeus
+"@G_20@":
+	$local1 = $param0 == 20;
+	if not $local1 goto "@G_21@";
+	return 318; // Réserve Raimon -> Ogres
+"@G_21@":
+	$local1 = $param0 == 21;
+	if not $local1 goto "@G_22@";
+	return 354; // Age d'or -> Dust Storm kit
+"@G_22@":
+	$local1 = $param0 == 22;
+	if not $local1 goto "@G_23@";
+	return 355; // Ultramegatetra -> Erg kit
+"@G_23@":
+	$local1 = $param0 == 23;
+	if not $local1 goto "@G_101@";
+	return 356; // KFT -> Current kit
+"@G_101@":
+	$local1 = $param0 == 101;
+	if not $local1 goto "@G_102@";
+	return 357; // Eclair -> Float kit
+"@G_102@":
+	$local1 = $param0 == 102;
+	if not $local1 goto "@G_103@";
+	return 358; // Méditation -> Volcano kit
+"@G_103@":
+	$local1 = $param0 == 103;
+	if not $local1 goto "@G_104@";
+	return 359; // Coup de vent -> Ash kit
+"@G_104@":
+	$local1 = $param0 == 104;
+	if not $local1 goto "@G_105@";
+	return 360; // Verdure -> Sunlight kit
+"@G_105@":
+	$local1 = $param0 == 105;
+	if not $local1 goto "@DEFAULT@";
+	return 361; // Ardent -> Hunting kit
+
+"@DEFAULT@":
+	return $param0;
+}
+
+WaitFrame($param0)
+{
+"@000@":
+	$local1 = 0 < $param0;
+	if not $local1 goto "@001@";
+	$param0 = $param0 - 1;
+	yield;
+	goto "@000@";
+"@001@":
+}
+
+WaitAnim($param0, $param1)
+{
+	$local1 = CtrlActvPush<25>();
+	$local4 = 0x00000008h | 0x00000004h;
+	$local1 = set_anm_res_animated($param0, $param1, $local4);
+"@000@":
+	$local3 = sub5610($param0);
+	$local2 = not $local3;
+	if $local2 goto "@000@";
+	$local1 = CtrlActvPop<25>();
+}
+
+CtrlActvPush()
+{
+	$local1 = sub2010(468);
+	$local1 = sub2010(474);
+	$local1 = sub2010(486);
+}
+
+CtrlActvPop()
+{
+	$local1 = sub2010(469);
+	$local1 = sub2010(475);
+	$local1 = sub2010(487);
+}
+
+AllCtrlDelete()
+{
+	$local1 = sub2010(464);
+	$local1 = sub2010(473);
+	$local1 = sub2010(482);
+	$local1 = sub2010(478);
+}
+
+GetPhotoItemName($param0, $param1, $param2)
+{
+	return $param2;
+}
+
+GetKiznaxPartyName($param0)
+{
+	return $param0;
+}
+
+GetPositionName($param0, $param1)
+{
+	$object0 = "";
+	if not $param1 goto "@000@";
+	$local1 = $param0 == 1;
+	if not $local1 goto "@001@";
+	$object0 = "gk_s";
+"@001@":
+	$local1 = $param0 == 2;
+	if not $local1 goto "@002@";
+	$object0 = "fw_s";
+"@002@":
+	$local1 = $param0 == 3;
+	if not $local1 goto "@003@";
+	$object0 = "mf_s";
+"@003@":
+	$local1 = $param0 == 4;
+	if not $local1 goto "@004@";
+	$object0 = "df_s";
+"@000@":
+"@004@":
+	$local1 = not $param1;
+	if not $local1 goto "@005@";
+	$local1 = $param0 == 1;
+	if not $local1 goto "@006@";
+	$object0 = "gk";
+"@006@":
+	$local1 = $param0 == 2;
+	if not $local1 goto "@007@";
+	$object0 = "fw";
+"@007@":
+	$local1 = $param0 == 3;
+	if not $local1 goto "@008@";
+	$object0 = "mf";
+"@008@":
+	$local1 = $param0 == 4;
+	if not $local1 goto "@009@";
+	$object0 = "df";
+"@005@":
+"@009@":
+	return $object0;
+}
+
+GetPartnerName($param0)
+{
+	$object0 = "";
+	$local1 = $param0 < 2;
+	if not $local1 goto "@000@";
+	return $object0;
+"@000@":
+	$object0 = format("partner_%d", $param0);
+	return $object0;
+}
+
+GetBackNoName($param0)
+{
+	$object0 = format("no%d", $param0);
+	return $object0;
+}
+
+GetSkillCtgyName($param0)
+{
+	$object0 = "";
+	$local1 = $param0 == 0;
+	if not $local1 goto "@000@";
+	$object0 = "ctgy_unknown";
+"@000@":
+	$local1 = $param0 == 1;
+	if not $local1 goto "@001@";
+	$object0 = "ctgy_shoot";
+"@001@":
+	$local1 = $param0 == 2;
+	if not $local1 goto "@002@";
+	$object0 = "ctgy_dribble";
+"@002@":
+	$local1 = $param0 == 3;
+	if not $local1 goto "@003@";
+	$object0 = "ctgy_block";
+"@003@":
+	$local1 = $param0 == 4;
+	if not $local1 goto "@004@";
+	$object0 = "ctgy_catch";
+"@004@":
+	$local2 = $param0 == 5;
+	$local3 = $param0 == 15;
+	$local1 = $local2 or $local3;
+	if not $local1 goto "@005@";
+	$object0 = "ctgy_skill";
+"@005@":
+	return $object0;
+}
+
+GetAttrName($param0)
+{
+	$object0 = "";
+	$local1 = $param0 == 1;
+	if not $local1 goto "@000@";
+	$object0 = "fuu";
+"@000@":
+	$local1 = $param0 == 2;
+	if not $local1 goto "@001@";
+	$object0 = "rin";
+"@001@":
+	$local1 = $param0 == 3;
+	if not $local1 goto "@002@";
+	$object0 = "ka";
+"@002@":
+	$local1 = $param0 == 4;
+	if not $local1 goto "@003@";
+	$object0 = "zan";
+"@003@":
+	$local1 = $param0 == 5;
+	if not $local1 goto "@004@";
+	$object0 = "mu";
+"@004@":
+	return $object0;
+}
+
+GetAttrNameStatus($param0)
+{
+	$object0 = "";
+	$local1 = $param0 == 1;
+	if not $local1 goto "@000@";
+	$object0 = "attr_fuu";
+"@000@":
+	$local1 = $param0 == 2;
+	if not $local1 goto "@001@";
+	$object0 = "attr_rin";
+"@001@":
+	$local1 = $param0 == 3;
+	if not $local1 goto "@002@";
+	$object0 = "attr_ka";
+"@002@":
+	$local1 = $param0 == 4;
+	if not $local1 goto "@003@";
+	$object0 = "attr_zan";
+"@003@":
+	$local1 = $param0 == 5;
+	if not $local1 goto "@004@";
+	$object0 = "attr_mu";
+"@004@":
+	return $object0;
+}
+
+GetGenderName($param0)
+{
+	$object0 = "";
+	$local1 = $param0 == 1;
+	if not $local1 goto "@000@";
+	$object0 = "gender_m";
+"@000@":
+	$local1 = $param0 == 2;
+	if not $local1 goto "@001@";
+	$object0 = "gender_f";
+"@001@":
+	return $object0;
+}
+
+GetGenderName_L($param0)
+{
+	$object0 = "";
+	$local1 = $param0 == 1;
+	if not $local1 goto "@000@";
+	$object0 = "gender_m_l";
+"@000@":
+	$local1 = $param0 == 2;
+	if not $local1 goto "@001@";
+	$object0 = "gender_f_l";
+"@001@":
+	return $object0;
+}
+
+GetGradeName($param0)
+{
+	$object0 = format("sy%02d", $param0);
+	return $object0;
+}
+
+ItemIconMerge2($param0, $param1, $param2, $param3)
+{
+	$local1 = sub2010(404, $param0, $param1, 24, 24, $param2, $param3);
+}
+
+MAINMENU_return_to_main_top()
+{
+	$local1 = MainMenu_UpDataTitle<25>();
+	$local1 = MAINMENU_ObjectCtrlActive<25>(1);
+	$local1 = MAINMENU_BustupViewCtrl<25>(1);
+	$local1 = set_element_visibility("SUB_BG_TOP", 1);
+	$local1 = set_element_visibility("SUB_BG_TOP_BASE", 1);
+	$local1 = set_element_visibility("SUB_BG_INV", 0);
+	$local1 = set_element_visibility("SUB_BG_INV_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_TAC", 0);
+	$local1 = set_element_visibility("SUB_BG_TAC_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_INF", 0);
+	$local1 = set_element_visibility("SUB_BG_INF_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_DAT", 0);
+	$local1 = set_element_visibility("SUB_BG_MASK", 1);
+	$local1 = set_element_visibility("SUB_BG_MASK_INF", 0);
+	$local1 = set_element_visibility("SUB_TOP_STATUS", 1);
+	$local1 = set_element_visibility("SUB_TOP_BTN_X", 1);
+}
+
+MAINMENU_return_to_main_inventory()
+{
+	$local1 = MainMenu_UpDataTitle<25>();
+	$local1 = MAINMENU_ObjectCtrlActive<25>(1);
+	$local1 = MAINMENU_BustupViewCtrl<25>(1);
+	$local1 = set_element_visibility("SUB_BG_TOP", 0);
+	$local1 = set_element_visibility("SUB_BG_TOP_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_INV", 1);
+	$local1 = set_element_visibility("SUB_BG_INV_BASE", 1);
+	$local1 = set_element_visibility("SUB_BG_TAC", 0);
+	$local1 = set_element_visibility("SUB_BG_TAC_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_INF", 0);
+	$local1 = set_element_visibility("SUB_BG_INF_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_DAT", 0);
+	$local1 = set_element_visibility("SUB_BG_MASK", 1);
+	$local1 = set_element_visibility("SUB_BG_MASK_INF", 0);
+	$local1 = set_element_visibility("SUB_TOP_STATUS", 0);
+	$local1 = set_element_visibility("SUB_TOP_BTN_X", 0);
+	$local1 = set_element_visibility("TOP_MENU_DESC", 1);
+}
+
+MAINMENU_return_to_main_info()
+{
+	$local1 = MAINMENU_ObjectCtrlActive<25>(1);
+	$local1 = MAINMENU_BustupViewCtrl<25>(1);
+	$local1 = set_element_visibility("SUB_BG_TOP", 0);
+	$local1 = set_element_visibility("SUB_BG_TOP_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_INV", 0);
+	$local1 = set_element_visibility("SUB_BG_INV_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_TAC", 0);
+	$local1 = set_element_visibility("SUB_BG_TAC_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_INF", 1);
+	$local1 = set_element_visibility("SUB_BG_INF_BASE", 1);
+	$local1 = set_element_visibility("SUB_BG_DAT", 0);
+	$local1 = set_element_visibility("SUB_BG_MASK", 0);
+	$local1 = set_element_visibility("SUB_BG_MASK_INF", 1);
+	$local1 = set_element_visibility("SUB_TOP_STATUS", 0);
+	$local1 = set_element_visibility("SUB_TOP_BTN_X", 0);
+	$local1 = set_element_visibility("TOP_MENU_DESC", 1);
+}
+
+MAINMENU_return_to_main_tactics()
+{
+	$local1 = MainMenu_UpDataTitle<25>();
+	$local1 = MAINMENU_ObjectCtrlActive<25>(1);
+	$local1 = MAINMENU_BustupViewCtrl<25>(1);
+	$local1 = set_element_visibility("SUB_BG_TOP", 0);
+	$local1 = set_element_visibility("SUB_BG_TOP_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_INV", 0);
+	$local1 = set_element_visibility("SUB_BG_INV_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_TAC", 1);
+	$local1 = set_element_visibility("SUB_BG_TAC_BASE", 1);
+	$local1 = set_element_visibility("SUB_BG_INF", 0);
+	$local1 = set_element_visibility("SUB_BG_INF_BASE", 0);
+	$local1 = set_element_visibility("SUB_BG_DAT", 0);
+	$local1 = set_element_visibility("SUB_BG_MASK", 0);
+	$local1 = set_element_visibility("SUB_BG_MASK_INF", 0);
+	$local1 = set_element_visibility("SUB_TOP_STATUS", 0);
+	$local1 = set_element_visibility("SUB_TOP_BTN_X", 0);
+	$local1 = set_element_visibility("TOP_MENU_DESC", 1);
+}
+
+MAINMENU_ObjectCtrlActive($param0)
+{
+	$local1 = set_element_visibility("MAIN_BG_TOP", $param0);
+	$local1 = set_element_visibility("SUB_TOP_BTN_B", $param0);
+	$local1 = not $param0;
+	if not $local1 goto "@000@";
+	$local1 = set_element_visibility("SUB_BG_TOP", $param0);
+	$local1 = set_element_visibility("SUB_BG_TOP_BASE", $param0);
+	$local1 = set_element_visibility("SUB_BG_INV", $param0);
+	$local1 = set_element_visibility("SUB_BG_INV_BASE", $param0);
+	$local1 = set_element_visibility("SUB_BG_TAC", $param0);
+	$local1 = set_element_visibility("SUB_BG_TAC_BASE", $param0);
+	$local1 = set_element_visibility("SUB_BG_INF", $param0);
+	$local1 = set_element_visibility("SUB_BG_INF_BASE", $param0);
+	$local1 = set_element_visibility("SUB_BG_DAT", $param0);
+	$local1 = set_element_visibility("SUB_BG_MASK", $param0);
+	$local1 = set_element_visibility("SUB_BG_MASK_INF", $param0);
+	$local1 = set_element_visibility("SUB_TOP_BTN_X", $param0);
+	$local1 = set_element_visibility("SUB_TOP_STATUS", $param0);
+	$local1 = set_element_visibility("TOP_MENU_DESC", $param0);
+"@000@":
+	$local1 = set_element_visibility("SUB_TOP_BTN_A", $param0);
+	$local1 = set_element_visibility("MAIN_TOP_STATUS", $param0);
+	$local1 = set_element_visibility("MAIN_TOP_SHOUGO_STR", $param0);
+	$local1 = set_element_visibility("MAIN_TOP_NAME_0", $param0);
+	$local1 = set_element_visibility("MAIN_TOP_NAME_1", $param0);
+	$local1 = set_element_visibility("MAIN_TOP_NAME_2", $param0);
+	$local1 = set_element_visibility("MAIN_TOP_NAME_3", $param0);
+	$local1 = set_element_visibility("MAIN_TOP_NAME_4", $param0);
+}
+
+MAINMENU_BustupViewCtrl($param0)
+{
+	$local1 = set_element_visibility("TOP_BUSTUP_00", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_01", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_02", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_10", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_11", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_12", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_20", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_21", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_22", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_30", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_31", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_32", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_40", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_41", $param0);
+	$local1 = set_element_visibility("TOP_BUSTUP_42", $param0);
+	$local1 = set_element_visibility("MAIN_BG_TOP_00", 0);
+	$local1 = set_element_visibility("MAIN_BG_TOP_01", 0);
+	$local1 = set_element_visibility("MAIN_BG_TOP_02", 0);
+	$local1 = set_element_visibility("MAIN_BG_TOP_03", 0);
+	$local1 = set_element_visibility("MAIN_BG_TOP_04", 0);
+	$local1 = set_element_visibility("MAIN_TOP_STATUS_0", 0);
+	$local1 = set_element_visibility("MAIN_TOP_STATUS_1", 0);
+	$local1 = set_element_visibility("MAIN_TOP_STATUS_2", 0);
+	$local1 = set_element_visibility("MAIN_TOP_STATUS_3", 0);
+	$local1 = set_element_visibility("MAIN_TOP_STATUS_4", 0);
+	$object0 = 0;
+"@000@":
+	$local1 = $object0 < 5;
+	if not $local1 goto "@001@";
+	$object1 = format("MAIN_BG_TOP_%02d", $object0);
+	$object2 = format("MAIN_TOP_STATUS_%d", $object0);
+	$local1 = set_element_visibility($object1, $param0);
+	$local1 = set_element_visibility($object2, $param0);
+	$object0 = $object0 + 1;
+	goto "@000@";
+"@001@":
+}
+
+MainMenu_UpDataTitle()
+{
+	$object0 = "";
+	$local1 = sub2010(1500, $object0);
+	$local1 = sub2010(430, "MAIN_TOP_SHOUGO_STR", $object0, 0, 1, 256, 1, 0, 1);
+	$local1 = move_element("MAIN_TOP_SHOUGO_STR", 260f, 223f);
+}
+
+BrightFadeN($param0, $param1)
+{
+	$local1 = sub2202($param0, 0f, $param1);
+"@000@":
+	$local2 = sub2209($param0);
+	if $local2 goto "@000@";
+}
+
+BrightFadeW($param0, $param1)
+{
+	$local1 = sub2202($param0, 1f, $param1);
+"@000@":
+	$local2 = sub2209($param0);
+	if $local2 goto "@000@";
+}
+
+BrightFadeB($param0, $param1)
+{
+	$local1 = sub2202($param0, -1f, $param1);
+"@000@":
+	$local2 = sub2209($param0);
+	if $local2 goto "@000@";
+}
+
+BrightFadeAllN($param0)
+{
+	$local1 = sub2212(0f, $param0);
+"@000@":
+	$local2 = sub2219();
+	if $local2 goto "@000@";
+}
+
+BrightFadeAllW($param0)
+{
+	$local1 = sub2212(1f, $param0);
+"@000@":
+	$local2 = sub2219();
+	if $local2 goto "@000@";
+}
+
+BrightFadeAllB($param0)
+{
+	$local1 = sub2212(-1f, $param0);
+"@000@":
+	$local2 = sub2219();
+	if $local2 goto "@000@";
+}
+
+BGMFadeIN($param0)
+{
+	$local1 = sub2010(705, 2, $object0);
+	$local1 = $object0 == 0;
+	if not $local1 goto "@000@";
+	return 0;
+"@000@":
+	$local1 = sub2010(706, 2, $object1);
+	$local1 = $object1 == 0;
+	if not $local1 goto "@001@";
+	return 0;
+"@001@":
+	$local1 = sub2010(702, 2, $object1, $param0);
+}
+
+BGMFadeOUT($param0)
+{
+	$local1 = sub2010(705, 2, $object0);
+	$local1 = $object0 == 0;
+	if not $local1 goto "@000@";
+	return 0;
+"@000@":
+	$local1 = sub2010(706, 2, $object1);
+	$local1 = $object1 == 0;
+	if not $local1 goto "@001@";
+	return 0;
+"@001@":
+	$local1 = sub2010(703, 2, $param0);
+}
+
+MakeMatrixCol($param0, $param1, $param2, $param3, $param4, $param5, $param6, $param7, $param8)
+{
+	$object0 = 0;
+	$object1 = $param3;
+"@000@":
+	if not 1 goto "@001@";
+	$object2 = 0;
+	$object3 = $param2;
+"@002@":
+	if not 1 goto "@003@";
+	$object4 = format("当たり%02d%02d", $object0, $object2);
+	$local1 = sub2010(460, $object4, $object3, $object1, $param4, $param5, $param8);
+	$local1 = sub2010(467, $object4, $object2, $object0);
+	$object2 = $object2 + 1;
+	$object3 = $object3 + $param6;
+	$local1 = $param0 <= $object2;
+	if not $local1 goto "@004@";
+	goto "@003@";
+"@004@":
+	goto "@002@";
+"@003@":
+	$object0 = $object0 + 1;
+	$object1 = $object1 + $param7;
+	$local1 = $param1 <= $object0;
+	if not $local1 goto "@005@";
+	goto "@001@";
+"@005@":
+	goto "@000@";
+"@001@":
+}
+
+MakeMatrixColCallbackNSC($param0, $param1, $param2, $param3, $param4)
+{
+	$object0 = 0;
+"@000@":
+	if not 1 goto "@001@";
+	$object1 = 0;
+"@002@":
+	if not 1 goto "@003@";
+	$object2 = format("当たり%02d%02d", $object0, $object1);
+	$local1 = sub2010(462, $object2, $param2, $param3, $param4);
+	$object1 = $object1 + 1;
+	$local1 = $param0 <= $object1;
+	if not $local1 goto "@004@";
+	goto "@003@";
+"@004@":
+	goto "@002@";
+"@003@":
+	$object0 = $object0 + 1;
+	$local1 = $param1 <= $object0;
+	if not $local1 goto "@005@";
+	goto "@001@";
+"@005@":
+	goto "@000@";
+"@001@":
+}
+
+MakeMatrixColCallbackT($param0, $param1, $param2)
+{
+	$object0 = 0;
+"@000@":
+	if not 1 goto "@001@";
+	$object1 = 0;
+"@002@":
+	if not 1 goto "@003@";
+	$object2 = format("当たり%02d%02d", $object0, $object1);
+	$local1 = sub2010(462, $object2, $param2);
+	$object1 = $object1 + 1;
+	$local1 = $param0 <= $object1;
+	if not $local1 goto "@004@";
+	goto "@003@";
+"@004@":
+	goto "@002@";
+"@003@":
+	$object0 = $object0 + 1;
+	$local1 = $param1 <= $object0;
+	if not $local1 goto "@005@";
+	goto "@001@";
+"@005@":
+	goto "@000@";
+"@001@":
+}
+
+ListBoxInit()
+{
+	$global0 = 0;
+	$global1 = "";
+	$global5 = "";
+	$global2 = "";
+	$global3 = "";
+	$global4 = "";
+	$global6 = 0;
+	$global7 = 0;
+	$global8 = 0;
+	$global9 = 0;
+	$global10 = 0;
+	$global11 = 0;
+	$global12 = 0;
+	$global13 = 0;
+	$global14 = 0;
+	$global15 = 0;
+	$global17 = 0;
+	$global18 = "";
+	$global19 = "";
+	$global20 = 0;
+}
+
+ListBoxSetCallback($param0)
+{
+	$global1 = $param0;
+}
+
+ListBoxSetCallback2($param0, $param1, $param2)
+{
+	$global2 = $param0;
+	$global3 = $param1;
+	$global4 = $param2;
+}
+
+ListBoxSetMatrixCol($param0, $param1, $param2, $param3, $param4, $param5, $param6, $param7, $param8)
+{
+	$global0 = $param8;
+	$global6 = $param6;
+	$global7 = $param7;
+	$object0 = 0;
+	$object1 = $param3;
+"@000@":
+	if not 1 goto "@001@";
+	$object2 = 0;
+	$object3 = $param2;
+"@002@":
+	if not 1 goto "@003@";
+	$object4 = format("ListBox_Col%02d%02d", $object0, $object2);
+	$local1 = sub2010(460, $object4, $object3, $object1, $param4, $param5, 0);
+	$local1 = sub2010(467, $object4, $object2, $object0);
+	$local1 = sub2010(462, $object4, "ListBox_Col_Touch");
+	$object2 = $object2 + 1;
+	$object3 = $object3 + $param6;
+	$local1 = $param0 <= $object2;
+	if not $local1 goto "@004@";
+	goto "@003@";
+"@004@":
+	goto "@002@";
+"@003@":
+	$object0 = $object0 + 1;
+	$object1 = $object1 + $param7;
+	$local1 = $param1 <= $object0;
+	if not $local1 goto "@005@";
+	goto "@001@";
+"@005@":
+	goto "@000@";
+"@001@":
+}
+
+ListBoxSetMatrixCol2($param0, $param1, $param2, $param3, $param4, $param5, $param6, $param7, $param8)
+{
+	$global0 = $param8;
+	$global6 = $param6;
+	$global7 = $param7;
+	$object0 = 0;
+	$object1 = $param3;
+"@000@":
+	if not 1 goto "@001@";
+	$object2 = 0;
+	$object3 = $param2;
+"@002@":
+	if not 1 goto "@003@";
+	$object4 = format("ListBox_Col%02d%02d", $object0, $object2);
+	$local1 = sub2010(460, $object4, $object3, $object1, $param4, $param5, 0);
+	$local1 = sub2010(467, $object4, $object2, $object0);
+	$local1 = sub2010(462, $object4, "ListBox_Col_Normal", "ListBox_Col_Select", "ListBox_Col_Click");
+	$object2 = $object2 + 1;
+	$object3 = $object3 + $param6;
+	$local1 = $param0 <= $object2;
+	if not $local1 goto "@004@";
+	goto "@003@";
+"@004@":
+	goto "@002@";
+"@003@":
+	$object0 = $object0 + 1;
+	$object1 = $object1 + $param7;
+	$local1 = $param1 <= $object0;
+	if not $local1 goto "@005@";
+	goto "@001@";
+"@005@":
+	goto "@000@";
+"@001@":
+}
+
+ListBoxSetMatrixColDT($param0, $param1, $param2, $param3, $param4, $param5, $param6, $param7, $param8)
+{
+	$global0 = $param8;
+	$global6 = $param6;
+	$global7 = $param7;
+	$object0 = 0;
+	$object1 = $param3;
+"@000@":
+	if not 1 goto "@001@";
+	$object2 = 0;
+	$object3 = $param2;
+"@002@":
+	if not 1 goto "@003@";
+	$object4 = format("ListBox_Col%02d%02d", $object0, $object2);
+	$local1 = sub2010(460, $object4, $object3, $object1, $param4, $param5, 0);
+	$local1 = sub2010(467, $object4, $object2, $object0);
+	$local1 = sub2010(462, $object4, "ListBox_Col_Normal", "ListBox_Col_Touch", "ListBox_Col_Select", "ListBox_Col_Click2", 0);
+	$object2 = $object2 + 1;
+	$object3 = $object3 + $param6;
+	$local1 = $param0 <= $object2;
+	if not $local1 goto "@004@";
+	goto "@003@";
+"@004@":
+	goto "@002@";
+"@003@":
+	$object0 = $object0 + 1;
+	$object1 = $object1 + $param7;
+	$local1 = $param1 <= $object0;
+	if not $local1 goto "@005@";
+	goto "@001@";
+"@005@":
+	goto "@000@";
+"@001@":
+}
+
+ListBoxSetCursor($param0)
+{
+	$global5 = $param0;
+}
+
+ListBoxAlignment($param0, $param1, $param2)
+{
+	$object0 = $param0 * $param1;
+	$object1 = $param2 % $param0;
+	if not $object1 goto "@000@";
+	$local1 = $param0 - $object1;
+	$param2 = $param2 + $local1;
+"@000@":
+	$local1 = $param2 < $object0;
+	if not $local1 goto "@001@";
+	$param2 = $object0;
+"@001@":
+	return $param2;
+}
+
+ListBoxSetKey($param0, $param1, $param2, $param3, $param4, $param5)
+{
+	$param2 = ListBoxAlignment<25>($param0, $param1, $param2);
+	$local1 = sub2010(480, "ListBox_Key", 2, $param0, $param1, $param2, "ListBox_Key_Select");
+	$local1 = sub2010(484, "ListBox_Key", $param3, $param4, $param5);
+	$global14 = $param5 / $param0;
+	$global15 = $param2 / $param0;
+	$local1 = $param1 - 1;
+	$global15 = $global15 - $local1;
+	$local1 = $global15 < 1;
+	if not $local1 goto "@000@";
+	$global15 = 1;
+"@000@":
+	$local1 = ListBoxUpdateCursor<25>();
+}
+
+ListBoxSetDTAnmName($param0, $param1)
+{
+	$global18 = $param0;
+	$global19 = $param1;
+	$local1 = ListBox_SetAnm<25>("off");
+}
+
+ListBoxSetDisableDT($param0)
+{
+	$global20 = $param0;
+}
+
+ListBoxSetScrollBar($param0, $param1, $param2, $param3, $param4, $param5)
+{
+	$global8 = $param0;
+	$global9 = $param4;
+	$global10 = $param5;
+	$local1 = sub2010(488, "ListBox_Key", $object0, $object1, $object2, $object3, $object4);
+	$object5 = 1f / $object3;
+	$local1 = $object1 * $object2;
+	$object5 = $object5 * $local1;
+	$local1 = 1f < $object5;
+	if not $local1 goto "@000@";
+	$object5 = 1f;
+"@000@":
+	$local1 = sub2010(410, $param1, $param3, $object6, $object7);
+	$local1 = $object7 * $object5;
+	$object8 = math_floor($local1);
+	$local1 = $object8 < 12;
+	if not $local1 goto "@001@";
+	$object8 = 12;
+"@001@":
+	$global11 = $object6;
+	$global12 = $object8;
+	$global13 = $object7;
+	$local1 = sub2010(403, $param0, $param1, $param2);
+	$object9 = 4;
+	$object10 = 0;
+	$local1 = $object8 - $object9;
+	$object11 = $local1 - $object9;
+	$local1 = sub2010(411, $param3, 0, $object10, $object6, $object9, $param4, $param5, $object6, $object9);
+	$object10 = $object10 + $object9;
+	$param5 = $param5 + $object9;
+	$local1 = sub2010(411, $param3, 0, $object10, $object6, $object11, $param4, $param5, $object6, $object11);
+	$object10 = $object10 + $object11;
+	$param5 = $param5 + $object11;
+	$local5 = $global13 - $object9;
+	$local1 = sub2010(411, $param3, 0, $local5, $object6, $object9, $param4, $param5, $object6, $object9);
+	$local1 = sub2010(405);
+	$local1 = ListBoxUpdateScrollbar<25>(0);
+}
+
+ListBoxCallback()
+{
+	if not $global1 goto "@000@";
+	$local1 = sub3120($global1);
+"@000@":
+}
+
+ListBoxGetSel()
+{
+	$local1 = sub2010(483, "ListBox_Key", $object0, $object1, $object2);
+	return $object0;
+}
+
+ListBoxGetCol()
+{
+	$local1 = sub2010(483, "ListBox_Key", $object0, $object1, $object2);
+	return $object1;
+}
+
+ListBoxGetRow()
+{
+	$local1 = sub2010(483, "ListBox_Key", $object0, $object1, $object2);
+	return $object2;
+}
+
+ListBoxGetTop()
+{
+	$local1 = sub2010(483, "ListBox_Key", $object0, $object1, $object2, $object3);
+	return $object3;
+}
+
+ListBox_SetAnm($param0)
+{
+	$local3 = $global18 != "";
+	$local4 = $global19 != "";
+	$local2 = $local3 and $local4;
+	if not $local2 goto "@000@";
+	$object0 = ListBoxGetSel<25>();
+	$object1 = ListBoxGetTop<25>();
+	$local3 = $object0 - $object1;
+	$object2 = format("%s%02d_%s", $global19, $local3, $param0);
+	$local1 = $param0 == "on";
+	if not $local1 goto "@001@";
+	$local1 = CtrlActvPush<25>();
+	$local4 = 0x00000008h | 0x00000004h;
+	$local1 = set_anm_res_animated($global18, $object2, $local4);
+"@002@":
+	$local3 = sub5610($global18);
+	$local2 = not $local3;
+	if $local2 goto "@002@";
+	$local1 = CtrlActvPop<25>();
+	goto "@003@";
+"@001@":
+	$local1 = set_anm_res_animated($global18, $object2);
+"@003@":
+"@000@":
+}
+
+ListBox_Col_Touch()
+{
+	$global17 = 1;
+	$local1 = sub2010(483, "ListBox_Key", $object0, $object1, $object2);
+	$object3 = $unk0;
+	$object4 = $unk1;
+	$local2 = $object3 != $object1;
+	$local3 = $object4 != $object2;
+	$local1 = $local2 or $local3;
+	if not $local1 goto "@000@";
+	$local1 = sub2010(451, $global0);
+	$global17 = 0;
+	$local1 = sub2010(484, "ListBox_Key", $object3, $object4);
+	$local1 = ListBoxUpdateCursor<25>();
+	$local1 = ListBox_SetAnm<25>("off");
+	$local1 = ListBoxCallback<25>();
+	goto "@001@";
+"@000@":
+	$local1 = not $global20;
+	if not $local1 goto "@002@";
+	$local1 = ListBox_SetAnm<25>("touch");
+	goto "@003@";
+"@002@":
+	$object5 = 0;
+	$object6 = 0;
+	$local1 = sub2010(495, 0, $object5, $object6);
+	$local1 = $object5 and $object6;
+	if not $local1 goto "@004@";
+	$local1 = sub2010(451, $object6);
+"@003@":
+"@001@":
+"@004@":
+}
+
+ListBox_Col_Normal()
+{
+	$local1 = ListBox_SetAnm<25>("off");
+	$local1 = $global2 != "";
+	if not $local1 goto "@000@";
+	$local1 = sub3120($global2);
+"@000@":
+}
+
+ListBox_Col_Select()
+{
+	$object0 = $unk0;
+	$object1 = $unk1;
+	$local1 = sub2010(484, "ListBox_Key", $object0, $object1);
+	$local1 = ListBoxUpdateCursor<25>();
+	$local3 = not $global20;
+	$local1 = $global17 and $local3;
+	if not $local1 goto "@000@";
+	$local1 = ListBox_SetAnm<25>($object1, "touch");
+"@000@":
+	$local1 = $global3 != "";
+	if not $local1 goto "@001@";
+	$local1 = sub3120($global3);
+"@001@":
+}
+
+ListBox_Col_Click()
+{
+	$local1 = $global4 != "";
+	if not $local1 goto "@000@";
+	$local1 = sub3120($global4);
+"@000@":
+}
+
+ListBox_Col_Click2()
+{
+	$local3 = not $global20;
+	$local1 = $global17 and $local3;
+	if not $local1 goto "@000@";
+	$local1 = ListBox_SetAnm<25>("on");
+	$local1 = sub2010(497, 0, 0);
+"@000@":
+}
+
+ListBox_Key_Select()
+{
+	$local1 = ListBoxUpdateCursor<25>();
+	$local1 = ListBoxUpdateScrollbar<25>(1);
+	$local1 = ListBox_SetAnm<25>("off");
+	$local1 = sub2010(451, $global0);
+	$local1 = ListBoxCallback<25>();
+}
+
+ListBoxUpdateCursor()
+{
+	$local1 = $global5 == "";
+	if not $local1 goto "@000@";
+	return 0;
+"@000@":
+	$local1 = sub2010(483, "ListBox_Key", $object0, $object1, $object2);
+	$object3 = $object1 * $global6;
+	$object4 = $object2 * $global7;
+	$local1 = set_element_offset($global5, $object3, $object4);
+}
+
+ListBox_Bar_End()
+{
+	$local1 = $global15 == 1;
+	if not $local1 goto "@000@";
+	return 0;
+"@000@":
+	$local1 = ListBoxUpdateScrollbar<25>(1);
+	$local1 = ListBox_SetAnm<25>("off");
+}
+
+ListBox_Bar_Move()
+{
+	$local1 = $global15 == 1;
+	if not $local1 goto "@000@";
+	return 0;
+"@000@":
+	$object0 = $global13 - $global12;
+	$local1 = ctrl_pen_get_ly();
+	$local2 = sub1213();
+	$object1 = $local1 - $local2;
+	$object2 = $global16 + $object1;
+	$local1 = $object2 < 0;
+	if not $local1 goto "@001@";
+	$object2 = 0;
+"@001@":
+	$local1 = $object0 < $object2;
+	if not $local1 goto "@002@";
+	$object2 = $object0;
+"@002@":
+	$local1 = set_element_offset($global8, 0, $object2);
+	$local2 = $global15 - 1;
+	$object3 = 1f / $local2;
+	$object4 = $object0 * $object3;
+	$local1 = $object4 * 0.5f;
+	$object2 = $object2 + $local1;
+	$object5 = $object2 % $object4;
+	$object2 = $object2 - $object5;
+	$object6 = $object2 / $object4;
+	$object6 = math_ceiling($object6);
+	$local1 = $global15 <= $object6;
+	if not $local1 goto "@003@";
+	$object6 = $global15 - 1;
+"@003@":
+	$local1 = $object6 == $global14;
+	if not $local1 goto "@004@";
+	return 0;
+"@004@":
+	$local2 = $global15 <= $global14;
+	if not $local2 goto "@005@";
+	$local2 = $object6 == $global15;
+	if not $local2 goto "@006@";
+	return 0;
+"@006@":
+	$global14 = $global15 - 1;
+"@005@":
+	$global14 = $object6;
+	$local1 = sub2010(488, "ListBox_Key", $object7, $object8, $object9, $object10, $object11);
+	$object12 = $global14 * $object8;
+	$local1 = sub2010(483, "ListBox_Key", $object13, $object14, $object15);
+	$local1 = sub2010(484, "ListBox_Key", $object14, $object15, $object12);
+	$local1 = ListBox_SetAnm<25>("off");
+	$local1 = sub2010(451, $global0);
+	$local1 = ListBoxCallback<25>();
+}
+
+ListBox_Bar_Start()
+{
+	$local1 = $global15 == 1;
+	if not $local1 goto "@000@";
+	return 0;
+"@000@":
+	$local1 = get_element_offset($global8, $object0, $object1);
+	$global16 = $object1;
+}
+
+ListBoxUpdateScrollbar($param0)
+{
+	$object0 = GetNowScrollPosY<25>();
+	$local1 = $param0 == 1;
+	if not $local1 goto "@000@";
+	$local1 = set_element_animation_smooth($global8, 0, $object0, 5, 0);
+	goto "@001@";
+"@000@":
+	$local1 = set_element_offset($global8, 0, $object0);
+"@001@":
+	$local1 = sub2010(462, "ListBox_Col_Bar", "ListBox_Bar_End", "ListBox_Bar_Move", "ListBox_Bar_Start", 0);
+	$local4 = $global9 - 6;
+	$local6 = $global10 + $object0;
+	$local5 = $local6 - 5;
+	$local6 = $global11 + 12;
+	$local7 = $global12 + 10;
+	$local1 = sub2010(460, "ListBox_Col_Bar", $local4, $local5, $local6, $local7, 0);
+}
+
+GetNowScrollPosY()
+{
+	$local1 = $global15 == 1;
+	if not $local1 goto "@000@";
+	return 0;
+"@000@":
+	$local1 = sub2010(488, "ListBox_Key", $object0, $object1, $object2, $object3, $object4);
+	$object5 = ListBoxGetTop<25>();
+	$object6 = $object5 / $object1;
+	$local2 = $global15 - 1;
+	$local1 = $local2 < $object6;
+	if not $local1 goto "@001@";
+	$local1 = $global13 - $global12;
+	return $local1;
+"@001@":
+	$local3 = $global13 - $global12;
+	$local1 = $local3 * $object6;
+	$local2 = $global15 - 1;
+	$object7 = $local1 / $local2;
+	return $object7;
+}
+
+BtnPackInit($param0)
+{
+	$global21 = $param0;
+	$local1 = sub2010(470, $global21);
+}
+
+BtnPackAdding($param0, $param1, $param2, $param3, $param4, $param5, $param6, $param7, $param8, $param9, $param10)
+{
+	$object0 = format("%s_%s", $global21, $param0);
+	$local1 = $param9 != "";
+	if not $local1 goto "@000@";
+	$local1 = sub2010(460, $object0, $param1, $param2, $param3, $param4, $param10);
+	goto "@001@";
+"@000@":
+	$local1 = sub2010(460, $object0, 0, 0, 0, 0, $param10);
+"@001@":
+	$local1 = sub2010(462, $object0, "BtnPack_Normal", "BtnPack_Select", "BtnPack_Click");
+	$local1 = sub2010(471, $global21, $param6, "BtnPack_Decide", $param10, $object0);
+	$local1 = sub2010(477, $object0, $param0, $param5, $param7, $param8, $param9);
+}
+
+BtnPackAddingOn($param0, $param1, $param2, $param3, $param4, $param5, $param6, $param7, $param8, $param9, $param10, $param11)
+{
+	$object0 = format("%s_%d", $global21, $param8);
+	$local1 = sub2010(460, $object0, $param1, $param2, $param3, $param4, 0);
+	$local1 = sub2010(462, $object0, "BtnPack_Normal_On", "BtnPack_Select_On", "BtnPack_Click_On");
+	$local1 = sub2010(471, $global21, $param8, "BtnPack_Normal_On", "BtnPack_Select_On", "BtnPack_Click_On", $object0);
+	$local1 = sub2010(477, $object0, $param0, "", $param9, $param10, $param11, $param5, $param6, $param7);
+}
+
+BtnPackAllDelete()
+{
+	$local1 = sub2010(464);
+	$local1 = sub2010(473);
+	$local1 = sub2010(478);
+}
+
+BtnPack_UpdataAnm($param0, $param1, $param2, $param3)
+{
+	$object0 = format("%s_%s", $global21, $param0);
+	$local1 = sub2010(440, $object0, $param1, $param2, $param3);
+	$local1 = set_anm_res_animated($param0, $param1);
+}
+
+BtnPackIptActv($param0, $param1)
+{
+	$local1 = sub2010(476, $global21, $param0, $param1);
+}
+
+BtnPackIptCant($param0, $param1, $param2)
+{
+	$local1 = sub2010(493, $global21, $param0, $param1, $param2);
+}
+
+BtnPack_Normal()
+{
+	$local1 = sub2010(479, $unk2, $object0, $object1, $object2, $object3, $object4);
+	$local1 = sub2010(408, $object0, $object2);
+}
+
+BtnPack_Select()
+{
+	$local1 = sub2010(479, $unk2, $object0, $object1, $object2, $object3, $object4);
+	$local1 = sub2010(408, $object0, $object3);
+}
+
+BtnPack_Click()
+{
+	$local1 = sub2010(479, $unk2, $object0, $object1, $object2, $object3, $object4);
+	$local1 = sub2010(408, $object0, $object2);
+	$local1 = sub2010(498, $object1);
+}
+
+BtnPack_Decide()
+{
+	$local1 = sub2010(479, $unk2, $object0, $object1, $object2, $object3, $object4);
+	$local3 = $object4 != 0;
+	$local1 = $unk3 and $local3;
+	if not $local1 goto "@000@";
+	$local1 = CtrlActvPush<25>();
+	$local5 = 0x00000008h | 0x00000004h;
+	$local1 = sub2010(408, $object0, $object4, $local5);
+"@001@":
+	$local3 = sub2010(409, $object0);
+	$local2 = not $local3;
+	if $local2 goto "@001@";
+	$local1 = CtrlActvPop<25>();
+"@000@":
+	$local1 = sub2010(498, $object1);
+}
+
+BtnPack_Normal_On()
+{
+	$local1 = sub2010(479, $unk2, $object0, $object1, $object2, $object3, $object4, $object5, $object6, $object7);
+	$local1 = sub2010(408, $object0, $object2);
+	$local1 = sub2010(498, $object5);
+}
+
+BtnPack_Select_On()
+{
+	$local1 = sub2010(479, $unk2, $object0, $object1, $object2, $object3, $object4, $object5, $object6, $object7);
+	$local1 = sub2010(408, $object0, $object3);
+	$local1 = sub2010(498, $object6);
+}
+
+BtnPack_Click_On()
+{
+	$local1 = sub2010(479, $unk2, $object0, $object1, $object2, $object3, $object4, $object5, $object6, $object7);
+	$local1 = sub2010(408, $object0, $object2);
+	$local1 = sub2010(498, $object7);
+}
+
+SystemYesNoSetBaseAnm($param0)
+{
+	$global22 = $param0;
+	$object0 = SystemYesNoGetAnm<25>($global27, "normal");
+	$local1 = set_anm_res_animated($global28, $object0);
+}
+
+SystemYesNoInit($param0, $param1, $param2, $param3, $param4, $param5, $param6)
+{
+	$global22 = "mes_win";
+	$global23 = $param4;
+	$global24 = $param5;
+	$global25 = $param6;
+	$global26 = 0;
+	$global27 = $param3;
+	$global28 = $param0;
+	$global29 = $param1;
+	$global30 = $param2;
+	$object0 = "SystemYesNo00";
+	$local1 = sub2010(460, $object0, 72, 126, 64, 24, 0);
+	$local1 = sub2010(467, $object0, 0, 0);
+	$local1 = sub2010(462, $object0, "SystemYesNo_Col_Normal", "SystemYesNo_Col_Touch", "SystemYesNo_Col_Select", "SystemYesNo_Col_Click", 0);
+	$object0 = "SystemYesNo10";
+	$local1 = sub2010(460, $object0, 184, 126, 64, 24, 0);
+	$local1 = sub2010(467, $object0, 1, 0);
+	$local1 = sub2010(462, $object0, "SystemYesNo_Col_Normal", "SystemYesNo_Col_Touch", "SystemYesNo_Col_Select", "SystemYesNo_Col_Click", 0);
+	$local1 = sub2010(470, "SystemYesNo_Btn");
+	$local1 = sub2010(471, "SystemYesNo_Btn", 0, "SystemYesNo_Btn_A", 0);
+	$local1 = sub2010(471, "SystemYesNo_Btn", 1, "SystemYesNo_Btn_B", 0);
+	$local1 = sub2010(480, "SystemYesNo_Key", 0, 2, 1, 2, "SystemYesNo_Key_Callback");
+	$local1 = sub2010(484, "SystemYesNo_Key", $param3, 0);
+	$object1 = SystemYesNoGetAnm<25>($param3, "normal");
+	$local1 = set_anm_res_animated($global28, $object1);
+}
+
+SystemYesNoCallback($param0)
+{
+	if not $param0 goto "@000@";
+	$local1 = sub3120($param0);
+"@000@":
+}
+
+SystemYesNoGetSel()
+{
+	$local1 = sub2010(483, "SystemYesNo_Key", $object0);
+	return $object0;
+}
+
+SystemYesNo_Col_Normal()
+{
+	$object0 = $unk0;
+	$object1 = SystemYesNoGetAnm<25>($object0, "normal");
+	$local1 = set_anm_res_animated($global28, $object1);
+}
+
+SystemYesNo_Col_Touch()
+{
+	$global26 = 1;
+	$object0 = $unk0;
+	$local1 = $object0 != $global27;
+	if not $local1 goto "@000@";
+	$global26 = 0;
+	$object1 = SystemYesNoGetAnm<25>($object0, "normal");
+	$local1 = set_anm_res_animated($global28, $object1);
+	$local1 = sub2010(451, $global25);
+	$global27 = $object0;
+	$local1 = sub2010(484, "SystemYesNo_Key", $object0, 0);
+"@000@":
+}
+
+SystemYesNo_Col_Select()
+{
+	$object0 = $unk0;
+	$object1 = SystemYesNoGetAnm<25>($object0, "touch");
+	$local1 = $global26 == 0;
+	if not $local1 goto "@000@";
+	$object1 = SystemYesNoGetAnm<25>($object0, "normal");
+"@000@":
+	$local1 = set_anm_res_animated($global28, $object1);
+	$local1 = sub2010(484, "SystemYesNo_Key", $object0, 0);
+}
+
+SystemYesNo_Col_Click()
+{
+	$object0 = $unk0;
+	$object1 = SystemYesNoGetAnm<25>($object0, "normal");
+	if not $global26 goto "@000@";
+	$local1 = $object0 == 0;
+	if not $local1 goto "@001@";
+	$local1 = sub2010(497, 0, 0);
+	goto "@002@";
+"@001@":
+	$local1 = sub2010(497, 1, 0);
+"@002@":
+"@000@":
+	$local1 = set_anm_res_animated($global28, $object1);
+}
+
+SystemYesNo_Btn_A()
+{
+	$object0 = SystemYesNoGetSel<25>();
+	$object1 = SystemYesNoGetAnm<25>($object0, "");
+	$local1 = $object0 == 0;
+	if not $local1 goto "@000@";
+	$local1 = sub2010(451, $global23);
+	$local1 = SystemYesNoCallback<25>($global29);
+	goto "@001@";
+"@000@":
+	$local1 = sub2010(451, $global24);
+	$local1 = SystemYesNoCallback<25>($global30);
+	$object1 = SystemYesNoGetAnm<25>(1, "");
+"@001@":
+	$local1 = WaitAnim<25>($global28, $object1);
+}
+
+SystemYesNo_Btn_B()
+{
+	$local1 = sub2010(484, "SystemYesNo_Key", 1, 0);
+	$local1 = sub2010(451, $global24);
+	$local1 = SystemYesNoCallback<25>($global30);
+	$object0 = SystemYesNoGetAnm<25>(1, "");
+	$local1 = WaitAnim<25>($global28, $object0);
+}
+
+SystemYesNo_Key_Callback()
+{
+	$object0 = $unk0;
+	$object1 = SystemYesNoGetAnm<25>($object0, "normal");
+	$local1 = set_anm_res_animated($global28, $object1);
+	$local1 = sub2010(451, $global25);
+	$global27 = $object0;
+}
+
+SyatemYesNoSetCol($param0, $param1, $param2, $param3, $param4)
+{
+	$object0 = format("SystemYesNo%d0", $param0);
+	$local1 = sub2010(460, $object0, $param1, $param2, $param3, $param4, 0);
+}
+
+SystemYesNoSetCol_Large()
+{
+	$local1 = SyatemYesNoSetCol<25>(0, 69, 192, 70, 30);
+	$local1 = SyatemYesNoSetCol<25>(1, 181, 192, 70, 30);
+}
+
+SystemYesNoGetAnm($param0, $param1)
+{
+	$object1 = "yes";
+	if not $param0 goto "@000@";
+	$object1 = "no";
+"@000@":
+	$local1 = $param1 != "";
+	if not $local1 goto "@001@";
+	$object0 = format("%s_%s_%s", $global22, $object1, $param1);
+	goto "@002@";
+"@001@":
+	$object0 = format("%s_%s", $global22, $object1);
+"@002@":
+	return $object0;
+}
+
+SystemOkInit($param0, $param1, $param2)
+{
+	$local1 = SystemOkInit_Ex<25>($param0, $param1, $param2, 0);
+}
+
+SystemOkInit_Ex($param0, $param1, $param2, $param3)
+{
+	$global31 = $param0;
+	$global32 = $param1;
+	$global33 = "mes_win_ok";
+	$global34 = $param2;
+	$local1 = sub2010(460, "SystemOK_Col", 128, 126, 64, 24, $global34);
+	$local1 = sub2010(462, "SystemOK_Col", "SystemOK_Col_Normal", "SystemOK_Col_Select", "SystemOK_Col_Click");
+	$local1 = sub2010(470, "SystemOK_Btn");
+	$local1 = sub2010(471, "SystemOK_Btn", $param3, "SystemOK_Btn_A", $global34);
+	$object0 = SystemOkGetAnm<25>("normal");
+	$local1 = set_anm_res_animated($param0, $object0);
+}
+
+SystemOK_Col_Normal()
+{
+	$object0 = SystemOkGetAnm<25>("normal");
+	$local1 = set_anm_res_animated($global31, $object0);
+}
+
+SystemOK_Col_Select()
+{
+	$object0 = SystemOkGetAnm<25>("touch");
+	$local1 = set_anm_res_animated($global31, $object0);
+}
+
+SystemOK_Col_Click()
+{
+	$local1 = SystemOkCallback<25>();
+	$object0 = SystemOkGetAnm<25>("normal");
+	$local1 = set_anm_res_animated($global31, $object0);
+}
+
+SystemOK_Btn_A()
+{
+	$local1 = SystemOkCallback<25>();
+	$object0 = SystemOkGetAnm<25>("");
+	$local1 = WaitAnim<25>($global31, $object0);
+}
+
+SystemOkCallback()
+{
+	if not $global32 goto "@000@";
+	$local1 = sub3120($global32);
+"@000@":
+}
+
+SystemOkSetBaseAnm($param0)
+{
+	$global33 = $param0;
+	$object0 = SystemOkGetAnm<25>("normal");
+	$local1 = set_anm_res_animated($global31, $object0);
+}
+
+SystemOkGetAnm($param0)
+{
+	$local1 = $param0 != "";
+	if not $local1 goto "@000@";
+	$object0 = format("%s_%s", $global33, $param0);
+	goto "@001@";
+"@000@":
+	$object0 = $global33;
+"@001@":
+	return $object0;
+}
+
+SyatemOkSetCol($param0, $param1, $param2, $param3)
+{
+	$local1 = sub2010(460, "SystemOK_Col", $param0, $param1, $param2, $param3, $global34);
+}
+
+SystemOkSetCol_Large()
+{
+	$local1 = SyatemOkSetCol<25>(124, 192, 70, 30);
+}
+
+SetRotChara($param0, $param1)
+{
+	$local1 = sub2010(304, $param0, $object0, $object1, $object2, $object3);
+	if not $local1 goto "@000@";
+	$object3 = $object3 + $param1;
+	$local1 = sub2010(303, $param0, $object0, $object1, $object2, $object3);
+"@000@":
+}
+
+SetStandPose($param0, $param1)
+{
+	$object0 = -13.2f;
+	$object1 = -9.8f;
+	$object2 = -50f;
+	$object3 = 0.23f;
+	$local1 = $param1 == 1;
+	if not $local1 goto "@000@";
+	$object0 = -10f;
+	$object1 = -9.8f;
+	$object2 = -50f;
+	$object3 = 0.2f;
+"@000@":
+	$local1 = $param1 == 2;
+	if not $local1 goto "@001@";
+	$local1 = log($param1);
+	$object0 = -11.7f;
+	$object1 = -10f;
+	$object2 = -50f;
+	$object3 = 0.23f;
+"@001@":
+	$local1 = $param1 == 3;
+	if not $local1 goto "@002@";
+	$local1 = log($param1);
+	$object0 = 11.7f;
+	$object1 = -10f;
+	$object2 = -50f;
+	$object3 = -0.23f;
+"@002@":
+	$local1 = $param1 == 4;
+	if not $local1 goto "@003@";
+	$object0 = -13.2f;
+	$object1 = -9.7f;
+	$object2 = -50f;
+	$object3 = 0.23f;
+"@003@":
+	$local1 = $param1 == 5;
+	if not $local1 goto "@004@";
+	$object0 = 13.2f;
+	$object1 = -9.7f;
+	$object2 = -50f;
+	$object3 = -0.23f;
+"@004@":
+	$local1 = sub2010(303, $param0, $object0, $object1, $object2, $object3);
+}
+
+GetHiModelFigureScale($param0)
+{
+	$object0 = 1f;
+	$local1 = $param0 == 1;
+	if not $local1 goto "@000@";
+	$object0 = 0.95f;
+"@000@":
+	$local1 = $param0 == 2;
+	if not $local1 goto "@001@";
+	$object0 = 0.85f;
+"@001@":
+	$local1 = $param0 == 3;
+	if not $local1 goto "@002@";
+	$object0 = 0.85f;
+"@002@":
+	$local1 = $param0 == 4;
+	if not $local1 goto "@003@";
+	$object0 = 0.95f;
+"@003@":
+	$local1 = $param0 == 6;
+	if not $local1 goto "@004@";
+	$object0 = 0.9f;
+"@004@":
+	$local1 = $param0 == 7;
+	if not $local1 goto "@005@";
+	$object0 = 0.95f;
+"@005@":
+	$local1 = $param0 == 8;
+	if not $local1 goto "@006@";
+	$object0 = 0.95f;
+"@006@":
+	return $object0;
+}
+
+SetHiModelScale($param0, $param1)
+{
+	$object0 = GetHiModelFigureScale<25>($param1);
+	$local1 = sub2010(308, $param0, $object0, $object0, $object0);
+}
+
+UniformMain()
+{
+	// Initialisation variable globale
+	$global35 = 0;
+	$global36 = 0;
+	
+	// Condition pour $global37
+	$object4 = sub2010(381, 1750);
+	$local1 = $object4 == 1;
+	if not $local1 goto "@007@";
+	$global37 = 1;
+	goto "@008@";
+"@007@":
+	$global37 = 0;
+"@008@":
+
+	$global38 = 0;
+	$global39 = 0;
+	$global41 = 0;
+	$global42 = 0;
+	$global43 = 0;
+	$global44 = 0;
+	$global45 = 0;
+
+	// Récupération de l'état des maillots CS (1751) et Galaxy (1752)
+	$object5 = sub2010(381, 1751); // maillot cs activé
+	$object6 = sub2010(381, 1752); // maillot galaxy activé
+
+	$local2 = $object5 == 1;
+	$local3 = $object6 == 1;
+	$local1 = $local2 and $local3;
+	if not $local1 goto "@MAIN_CHECK_CS@";
+	// Les 2 flags ne peuvent pas être activés en même temps : on reset les 2
+	$local9 = sub2010(380, 1751, 0);
+	$local9 = sub2010(380, 1752, 0);
+	$global46 = 0;
+	goto "@MAIN_CHECK_END@";
+
+"@MAIN_CHECK_CS@":
+	$local1 = $object5 == 1;
+	if not $local1 goto "@MAIN_CHECK_GALAXY@";
+	$global46 = 1;
+	goto "@MAIN_CHECK_END@";
+
+"@MAIN_CHECK_GALAXY@":
+	$local1 = $object6 == 1;
+	if not $local1 goto "@MAIN_CHECK_DEFAULT@";
+	$global46 = 2;
+	goto "@MAIN_CHECK_END@";
+
+"@MAIN_CHECK_DEFAULT@":
+	$global46 = 0;
+
+"@MAIN_CHECK_END@":
+	
+	$local1 = sub2010(4, $global36);
+	$global40 = $global36;
+	$object0 = $global40 / 5;
+	$local2 = 3 - 1;
+	$object0 = $object0 - $local2;
+	$local1 = $object0 < 0;
+	if not $local1 goto "@000@";
+	$object0 = 0;
+"@000@":
+	$global38 = $object0 * 5;
+	$local1 = sub4300(4, 54f);
+	$local4 = 25f * 3.1415927f;
+	$local3 = $local4 / 180;
+	$local1 = sub4242(4, $local3);
+	$local1 = sub2010(400, "MAIN_BG_UNI", 0, 0, 1);
+	$local1 = sub2010(400, "MAIN_UNI_NAME", 1, 0, 1);
+	$local1 = sub2010(400, "SUB_BG_UNI", 1, 1, 1);
+	$local1 = sub2010(400, "SUB_UNI_EQUIP_CURSOR", 2, 1, 1);
+	$local1 = sub2010(400, "SUB_UNI_CURSOR", 2, 1, 1);
+	$local1 = sub2010(400, "SUB_UNI_SCROLL", 2, 1, 1);
+	$local1 = sub2010(400, "SUB_UNI_BTN_A", 2, 1, 1);
+	$local1 = sub2010(400, "SUB_UNI_BTN_B", 2, 1, 1);
+	$local1 = sub2010(400, "SUB_UNI_BTN_X", 2, 1, 1);
+	$local1 = sub2010(400, "SUB_UNIFORM_NAME", 2, 1, 1);
+	$local1 = sub2010(400, "SUB_UNI_BTN_Y", 2, 1, 0);
+	$local1 = sub2010(400, "SUB_UNI_DESC", 2, 1, 1);
+	$local1 = sub2010(400, "SUB_UNIFORM_ICON_VIEW", 3, 1, 0);
+	$local1 = sub2010(400, "SUB_UNI_EQUIP_ICON", 3, 1, 0);
+	$local1 = sub2010(400, "SUB_CONFIRM_OK", 4, 1, 0);
+	$local1 = sub2010(400, "SUB_CONFIRM_STR", 4, 1, 0);
+	$object0 = "UniformMenu";
+	$object1 = "UniformMenuSub";
+	$local1 = sub2010(401, "MAIN_BG_UNI", $object0, $object1);
+	$local1 = sub2010(401, "SUB_BG_UNI", $object0, $object1);
+	$local1 = sub2010(401, "SUB_UNI_CURSOR", $object0, $object1);
+	$local1 = sub2010(401, "SUB_UNI_EQUIP_CURSOR", $object0, $object1);
+	$local1 = sub2010(401, "SUB_UNI_EQUIP_ICON", $object0, $object1);
+	$local1 = sub2010(401, "SUB_UNI_BTN_X", $object0, $object1);
+	$local1 = sub2010(401, "SUB_UNI_SCROLL", $object0, $object1);
+	$object1 = "Common";
+	$object0 = "Stationary";
+	$local1 = sub2010(401, "SUB_UNI_BTN_A", $object0, $object1);
+	$local1 = sub2010(401, "SUB_UNI_BTN_B", $object0, $object1);
+	$local1 = sub2010(401, "SUB_UNI_BTN_Y", $object0, $object1);
+	$local1 = sub2010(401, "SUB_CONFIRM_OK", $object0, $object1);
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("MAIN_BG_UNI", "main_bg_home", $local4);
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("SUB_BG_UNI", "sub_bg", $local4);
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("SUB_UNI_CURSOR", "cursor", $local4);
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("SUB_UNI_BTN_A", "a_ok_off", $local4);
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("SUB_UNI_BTN_B", "b_back_off", $local4);
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("SUB_UNI_BTN_X", "btn_x_off_fp", $local4);
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("SUB_CONFIRM_OK", "mes_win_ok_normal", $local4);
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("SUB_UNI_EQUIP_CURSOR", "bg_equip", $local4);
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("SUB_UNI_EQUIP_ICON", "bg_set", $local4);
+	$local1 = move_element("SUB_UNI_BTN_A", 2f, 208f);
+	$local1 = move_element("SUB_UNI_BTN_B", 268f, 208f);
+	$local1 = move_element("SUB_UNI_BTN_X", 118f, 208f);
+	$local1 = move_element("MAIN_UNI_NAME", 200f, 13f);
+	$local1 = move_element("SUB_UNIFORM_NAME", 160f, 128f);
+	$local1 = move_element("SUB_UNI_DESC", 8f, 155f);
+	$local1 = move_element("SUB_CONFIRM_STR", 160f, 60f);
+	$local1 = DrawMergeItemView<25>($global38);
+	$local1 = LoadHome3DChara<25>();
+	$local1 = View3DChara<25>($global37);
+"@001@":
+	if not 1 goto "@002@";
+	$local1 = $global35 == 0;
+	if not $local1 goto "@003@";
+	$local1 = SelectSlot<25>();
+"@003@":
+	$local1 = $global35 == 1;
+	if not $local1 goto "@004@";
+	$local1 = ConfirmOK<25>();
+"@004@":
+	$local1 = $global35 == -1;
+	if not $local1 goto "@005@";
+	goto "@002@";
+"@005@":
+	goto "@001@";
+"@002@":
+	$local1 = sub2212(-1f, 5f, 0);
+"@006@":
+	$local2 = sub2219();
+	if $local2 goto "@006@";
+	$local1 = sub2010(301);
+}
+
+SelectSlot()
+{
+	$local1 = CtrlSetup<25>($global37);
+	$local1 = SetEquipUniformIcon<25>();
+	$local1 = sub2212(0f, 5f, 0);
+"@000@":
+	$local2 = sub2219();
+	if $local2 goto "@000@";
+"@001@":
+	if not 1 goto "@002@";
+	$local1 = CheckCharaModelActv<25>();
+	$local1 = $global35 != 0;
+	if not $local1 goto "@003@";
+	goto "@002@";
+"@003@":
+	$object0 = $global37;
+	yield;
+	goto "@001@";
+"@002@":
+	$local1 = BtnPackAllDelete<25>();
+	$local1 = sub2010(464);
+	$local1 = sub2010(482);
+	yield;
+}
+
+ConfirmOK()
+{
+	$local1 = SystemOkInit<25>("SUB_CONFIRM_OK", "ConfirmSeq", 2);
+	$local1 = MakeMsg<25>();
+	$local1 = set_element_visibility("SUB_CONFIRM_OK", 1);
+	$local1 = set_element_visibility("SUB_CONFIRM_STR", 1);
+"@000@":
+	if not 1 goto "@001@";
+	$local1 = CheckCharaModelActv<25>();
+	$local1 = $global35 != 1;
+	if not $local1 goto "@002@";
+	$local1 = sub2010(464);
+	$local1 = sub2010(482);
+	goto "@001@";
+"@002@":
+	yield;
+	goto "@000@";
+"@001@":
+	$local1 = set_element_visibility("SUB_CONFIRM_OK", 0);
+	$local1 = set_element_visibility("SUB_CONFIRM_STR", 0);
+	$global39 = 0;
+	$global40 = $global36;
+	$local1 = SetEquipUniformIcon<25>();
+	$global41 = $global42;
+}
+
+KeyItemSlot()
+{
+	$object0 = ListBoxGetTop<25>();
+	$global36 = ListBoxGetSel<25>();
+	$local1 = SetItemInfoStr<25>();
+	if not $global39 goto "@000@";
+	$local1 = View3DChara<25>($global37);
+"@000@":
+	$local1 = $global38 != $object0;
+	if not $local1 goto "@001@";
+	$global38 = $object0;
+	$local1 = DrawMergeItemView<25>($global38);
+	$local1 = SetEquipUniformIcon<25>();
+"@001@":
+	$global39 = 1;
+	$local2 = sub2010(1, $global36, $object1, $object2, $object3, $object4);
+	$local1 = not $local2;
+	if not $local1 goto "@002@";
+	$local1 = BtnPackIptCant<25>(0, 1, 11);
+	$local1 = MatrixCtrlSetDisableDT<25>(1);
+	$local1 = set_tint("SUB_UNI_BTN_A", 0.8f, 0.8f, 0.8f);
+	$local1 = BtnPackIptCant<25>(2, 1, 11);
+	$local1 = set_tint("SUB_UNI_BTN_X", 0.8f, 0.8f, 0.8f);
+	return 0;
+"@002@":
+	$local2 = $global40 == $global36;
+	if not $local2 goto "@003@";
+	$local1 = BtnPackIptCant<25>(0, 1, 11);
+	$local1 = MatrixCtrlSetDisableDT<25>(1);
+	$local1 = set_tint("SUB_UNI_BTN_A", 0.8f, 0.8f, 0.8f);
+	$local1 = BtnPackIptCant<25>(2, 0, 0);
+	$local1 = set_tint("SUB_UNI_BTN_X", 1f, 1f, 1f);
+	return 0;
+"@003@":
+	$local1 = BtnPackIptCant<25>(0, 0, 0);
+	$local1 = MatrixCtrlSetDisableDT<25>(0);
+	$local1 = set_tint("SUB_UNI_BTN_A", 1f, 1f, 1f);
+	$local1 = BtnPackIptCant<25>(2, 0, 0);
+	$local1 = set_tint("SUB_UNI_BTN_X", 1f, 1f, 1f);
+}
+
+ConfirmSeq()
+{
+	$global35 = 0;
+	$local2 = sub2010(6);
+	$local1 = not $local2;
+	if not $local1 goto "@000@";
+	$local1 = sub2010(7);
+"@000@":
+}
+
+PushA()
+{
+	$local1 = sub2010(2, $global36);
+	$global35 = 1;
+}
+
+PushB()
+{
+	$global35 = -1;
+}
+
+PushX()
+{
+	$local1 = $global37 == 0;
+	if not $local1 goto "@000@";
+	$global37 = 1;
+	$local2 = sub2010(380, 1750, 1);
+	goto "@001@";
+"@000@":
+	$global37 = 0;
+	$local2 = sub2010(380, 1750, 0);
+"@001@":
+	$global45 = 1;
+	$local1 = CtrlSetup<25>($global37);
+}
+
+PushL()
+{
+	// Vérifie les maillots débloqués (1743 = CS débloqué, 1744 = Galaxy débloqué)
+	$object0 = sub2010(381, 1743); // maillot cs débloqué
+	$object1 = sub2010(381, 1744); // maillot galaxy débloqué
+
+	// Si aucun maillot alternatif n'est débloqué, on ne fait rien
+	$local2 = $object0 == 0;
+	$local3 = $object1 == 0;
+	$local1 = $local2 and $local3;
+	if not $local1 goto "@L_NOT_BLOCKED@";
+	return 0;
+"@L_NOT_BLOCKED@":
+
+	// Défilement vers la gauche (sens inverse : GO -> Galaxy -> CS -> GO), en sautant les maillots non débloqués
+	$object2 = $global46;
+	$object3 = 0;
+
+"@L_LOOP_START@":
+	$local1 = $object3 < 3;
+	if not $local1 goto "@L_LOOP_END@";
+
+	$object2 = $object2 - 1;
+
+	// Si on descend en dessous de GO (0), on boucle vers Galaxy (2)
+	$local1 = $object2 < 0;
+	if not $local1 goto "@L_SKIP_RESET_BOUNDS@";
+	$object2 = 2;
+"@L_SKIP_RESET_BOUNDS@":
+
+	// if $object2 == 0 { break; }
+	$local1 = $object2 == 0;
+	if $local1 goto "@L_LOOP_END@";
+
+	// if $object2 == 1 and $object0 == 1 { break; }
+	$local2 = $object2 == 1;
+	$local3 = $object0 == 1;
+	$local1 = $local2 and $local3;
+	if $local1 goto "@L_LOOP_END@";
+
+	// if $object2 == 2 and $object1 == 1 { break; }
+	$local2 = $object2 == 2;
+	$local3 = $object1 == 1;
+	$local1 = $local2 and $local3;
+	if $local1 goto "@L_LOOP_END@";
+
+	$object3 = $object3 + 1;
+	goto "@L_LOOP_START@";
+"@L_LOOP_END@":
+	$global46 = $object2;
+
+	// Mise à jour des flags 1751 (maillot cs activé) et 1752 (maillot galaxy activé)
+	$local1 = $global46 == 0;
+	if not $local1 goto "@L_FLAG_1@";
+	$local9 = sub2010(380, 1751, 0);
+	$local9 = sub2010(380, 1752, 0);
+	goto "@L_FLAG_END@";
+
+"@L_FLAG_1@":
+	$local1 = $global46 == 1;
+	if not $local1 goto "@L_FLAG_2@";
+	$local9 = sub2010(380, 1751, 1);
+	$local9 = sub2010(380, 1752, 0);
+	goto "@L_FLAG_END@";
+
+"@L_FLAG_2@":
+	$local1 = $global46 == 2;
+	if not $local1 goto "@L_FLAG_END@";
+	$local9 = sub2010(380, 1751, 0);
+	$local9 = sub2010(380, 1752, 1);
+
+"@L_FLAG_END@":
+	$global45 = 1;
+	$local1 = View3DChara<25>($global37);
+}
+
+PushR()
+{
+	// Vérifie les maillots débloqués (1743 = CS débloqué, 1744 = Galaxy débloqué)
+	$object0 = sub2010(381, 1743); // maillot cs débloqué
+	$object1 = sub2010(381, 1744); // maillot galaxy débloqué
+
+	// Si aucun maillot alternatif n'est débloqué, on ne fait rien
+	$local2 = $object0 == 0;
+	$local3 = $object1 == 0;
+	$local1 = $local2 and $local3;
+	if not $local1 goto "@R_NOT_BLOCKED@";
+	return 0;
+"@R_NOT_BLOCKED@":
+
+	// Défilement vers la droite (sens normal : GO -> CS -> Galaxy -> GO), en sautant les maillots non débloqués
+	$object2 = $global46;
+	$object3 = 0;
+
+"@R_LOOP_START@":
+	$local1 = $object3 < 3;
+	if not $local1 goto "@R_LOOP_END@";
+
+	$object2 = $object2 + 1;
+
+	// Si on dépasse Galaxy (2), on boucle vers GO (0)
+	$local1 = $object2 > 2;
+	if not $local1 goto "@R_SKIP_RESET_BOUNDS@";
+	$object2 = 0;
+"@R_SKIP_RESET_BOUNDS@":
+
+	// if $object2 == 0 { break; }
+	$local1 = $object2 == 0;
+	if $local1 goto "@R_LOOP_END@";
+
+	// if $object2 == 1 and $object0 == 1 { break; }
+	$local2 = $object2 == 1;
+	$local3 = $object0 == 1;
+	$local1 = $local2 and $local3;
+	if $local1 goto "@R_LOOP_END@";
+
+	// if $object2 == 2 and $object1 == 1 { break; }
+	$local2 = $object2 == 2;
+	$local3 = $object1 == 1;
+	$local1 = $local2 and $local3;
+	if $local1 goto "@R_LOOP_END@";
+
+	$object3 = $object3 + 1;
+	goto "@R_LOOP_START@";
+"@R_LOOP_END@":
+	$global46 = $object2;
+
+	// Mise à jour des flags 1751 (maillot cs activé) et 1752 (maillot galaxy activé)
+	$local1 = $global46 == 0;
+	if not $local1 goto "@R_FLAG_1@";
+	$local9 = sub2010(380, 1751, 0);
+	$local9 = sub2010(380, 1752, 0);
+	goto "@R_FLAG_END@";
+
+"@R_FLAG_1@":
+	$local1 = $global46 == 1;
+	if not $local1 goto "@R_FLAG_2@";
+	$local9 = sub2010(380, 1751, 1);
+	$local9 = sub2010(380, 1752, 0);
+	goto "@R_FLAG_END@";
+
+"@R_FLAG_2@":
+	$local1 = $global46 == 2;
+	if not $local1 goto "@R_FLAG_END@";
+	$local9 = sub2010(380, 1751, 0);
+	$local9 = sub2010(380, 1752, 1);
+
+"@R_FLAG_END@":
+	$global45 = 1;
+	$local1 = View3DChara<25>($global37);
+}
+
+CtrlSetup($param0)
+{
+	$local1 = BtnPackAllDelete<25>();
+	$object0 = 0;
+	$local1 = sub2010(0, $object0);
+	yield;
+	$local1 = ListBoxInit<25>();
+	$local1 = ListBoxSetCallback<25>("KeyItemSlot");
+	$local1 = ListBoxSetMatrixColDT<25>(5, 3, 72f, 28f, 26f, 26f, 32f, 32f, 4);
+	$local1 = ListBoxSetCursor<25>("SUB_UNI_CURSOR");
+	$local1 = $global36 - $global38;
+	$object1 = $local1 % 5;
+	$local1 = $global36 - $global38;
+	$object2 = $local1 / 5;
+	$local1 = ListBoxSetKey<25>(5, 3, $object0, $object1, $object2, $global38);
+	$local1 = ListBoxSetScrollBar<25>("SUB_UNI_SCROLL", "UniformMenuSub", "uni_sbs", "scroll", 237f, 30f);
+	$local1 = ListBoxCallback<25>();
+	$local1 = BtnPackInit<25>("BtnPack");
+	$local1 = BtnPackAdding<25>("SUB_UNI_BTN_A", 2f, 208f, 50f, 32f, "PushA", 0, "a_ok_off", "a_ok_touch", "a_ok_on", 1);
+	$local1 = BtnPackAdding<25>("SUB_UNI_BTN_B", 268f, 208f, 50f, 32f, "PushB", 1, "b_back_off", "b_back_touch", "b_back_on", 5);
+	
+	// --- ENREGISTREMENT DE L ET R (touches 4 et 5, sans textures) ---
+	$local1 = BtnPackAdding<25>("SUB_UNI_BTN_L", 0f, 0f, 0f, 0f, "PushL", 4, "", "", "", 1);
+	$local1 = BtnPackAdding<25>("SUB_UNI_BTN_R", 0f, 0f, 0f, 0f, "PushR", 5, "", "", "", 1);
+
+	$local1 = $param0 == 0;
+	if not $local1 goto "@000@";
+	$object4 = "main_bg_home";
+	$object3 = "btn_x_off_fp";
+	$local1 = BtnPackAdding<25>("SUB_UNI_BTN_X", 118f, 208f, 84f, 32f, "PushX", 2, "btn_x_off_fp", "btn_x_touch_fp", "btn_x_on_fp", 1);
+"@000@":
+	$local1 = $param0 == 1;
+	if not $local1 goto "@001@";
+	$object4 = "main_bg_away";
+	$object3 = "btn_x_off_gk";
+	$local1 = BtnPackAdding<25>("SUB_UNI_BTN_X", 118f, 208f, 84f, 32f, "PushX", 2, "btn_x_off_gk", "btn_x_touch_gk", "btn_x_on_gk", 1);
+"@001@":
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("SUB_UNI_BTN_X", $object3, $local4);
+	$local4 = 0x00000002h | 0x00000004h;
+	$local1 = set_anm_res_animated("MAIN_BG_UNI", $object4, $local4);
+	$local1 = BtnPackAddingOn<25>("SUB_UNI_BTN_Y", 0, 0, 0, 0, "", "Callback_Rot3DModel", "", 3, "b_back_off", "b_back_off", "");
+	yield;
+}
+
+Callback_Rot3DModel()
+{
+	$object0 = 0f;
+	$local1 = sub2010(1301, 0);
+	if not $local1 goto "@000@";
+	$object0 = -0.1f;
+"@000@":
+	$local1 = sub2010(1301, 1);
+	if not $local1 goto "@001@";
+	$object0 = 0.1f;
+"@001@":
+	$local1 = SetRotChara<25>("ハイポリ", $object0);
+	$local1 = SetRotChara<25>("ハイポリ2", $object0);
+	$local1 = SetRotChara<25>("ハイポリ3", $object0);
+	$local1 = SetRotChara<25>("ハイポリ4", $object0);
+}
+
+SetItemInfoStr()
+{
+	$local1 = sub2010(1, $global36, $object0, $object1, $object2, $object3);
+	if not $local1 goto "@000@";
+	$local1 = set_element_visibility("MAIN_UNI_NAME", 1);
+	$local1 = set_element_visibility("SUB_UNIFORM_NAME", 1);
+	$local1 = set_element_visibility("SUB_UNI_DESC", 1);
+	$local1 = sub2010(430, "MAIN_UNI_NAME", $object0, 0, 1, 256, 0, 1);
+	$local1 = sub2010(430, "SUB_UNIFORM_NAME", $object0, 1, 1, 256, 0, 1);
+	$local1 = sub2010(430, "SUB_UNI_DESC", $object1, 0, 1, 256, 1);
+	return 0;
+"@000@":
+	$local1 = set_element_visibility("MAIN_UNI_NAME", 0);
+	$local1 = set_element_visibility("SUB_UNIFORM_NAME", 0);
+	$local1 = set_element_visibility("SUB_UNI_DESC", 0);
+}
+
+DrawMergeItemView($param0)
+{
+	$local1 = set_element_visibility("SUB_UNIFORM_ICON_VIEW", 1);
+	$object0 = "UniformMenuItem";
+	$local1 = sub2010(6);
+	if not $local1 goto "@000@";
+	$object0 = "UniEmbMenuItem";
+"@000@":
+	$local1 = sub2010(403, "SUB_UNIFORM_ICON_VIEW", $object0, "item_icon");
+	$object1 = 0;
+"@001@":
+	$local1 = $object1 < 15;
+	if not $local1 goto "@002@";
+	$object2 = $param0 + $object1;
+	$local1 = sub2010(1, $object2, $object3, $object4, $object5, $object6, $object7, 0);
+	if not $local1 goto "@003@";
+	$object8 = 73f;
+	$object9 = 29f;
+	$object10 = $object1 / 5;
+	$object11 = $object1 % 5;
+	$local1 = 32f * $object11;
+	$object8 = $object8 + $local1;
+	$local1 = 32f * $object10;
+	$object9 = $object9 + $local1;
+	$local1 = ItemIconMerge2<25>($object6, $object7, $object8, $object9);
+"@003@":
+	$object1 = $object1 + 1;
+	goto "@001@";
+"@002@":
+	$local1 = sub2010(405);
+}
+
+View3DChara($param0)
+{
+	$local1 = $global37 == 1;
+	if not $local1 goto "@000@";
+	$object0 = 0;
+	goto "@001@";
+"@000@":
+	$object0 = 1;
+"@001@":
+	$local1 = Updata3DCharaModel<25>($object0);
+}
+
+LoadHome3DChara()
+{
+	// Détermination de la valeur à appliquer (stockée dans $object6)
+	$local1 = $global37 == 1;
+	if not $local1 goto "@002@";
+	$object6 = 0;
+	goto "@003@";
+"@002@":
+	$object6 = 1;
+"@003@":
+
+	$local1 = sub2010(3, $global36, 0, $object0, $object1, $object2, $object3, $object4, $object5);
+	if not $local1 goto "@000@";
+	$local1 = sub2010(300, "ハイポリ", $object0, $object1, $object2, $object3, 0, $object4, $object6, $object6, $object6);
+	$local1 = SetStandPose<25>("ハイポリ", 2);
+	$local1 = SetHiModelScale<25>("ハイポリ", $object5);
+	$local1 = sub2010(302, "ハイポリ", "011_立ち");
+	$local1 = sub2010(306, "ハイポリ", 0);
+	$global41 = $object4;
+	$global42 = $object4;
+	$global43 = $object0;
+"@000@":
+	yield;
+	$local1 = sub2010(3, $global36, 1, $object0, $object1, $object2, $object3, $object4, $object5);
+	if not $local1 goto "@001@";
+	$local1 = sub2010(300, "ハイポリ2", $object0, $object1, $object2, $object3, 1, $object4, $object6, $object6, $object6);
+	$local1 = SetStandPose<25>("ハイポリ2", 3);
+	$local1 = SetHiModelScale<25>("ハイポリ2", $object5);
+	$local1 = sub2010(302, "ハイポリ2", "011_立ち");
+	$local1 = sub2010(306, "ハイポリ2", 0);
+	$global44 = $object0;
+"@001@":
+}
+
+Updata3DCharaModel($param0)
+{
+	$local1 = sub2010(3, $global36, 0, $object0, $object1, $object2, $object3, $object4);
+	if not $local1 goto "@000@";
+	
+	// Utilisation de la fonction personnalisée à la place de $local3 = $object4 + 200;
+	$local3 = GetEquivalentUniform<25>($object4, $global46);
+	
+	$local2 = $global42 != $local3;
+	$local1 = $local2 or $global45;
+	if not $local1 goto "@001@";
+	$local1 = sub2010(307, "ハイポリ", 0, $object0, 0, $param0, $local3);
+	$local1 = sub2010(306, "ハイポリ", 0);
+"@001@":
+	goto "@002@";
+"@000@":
+	$local1 = $global42 != $global41;
+	if not $local1 goto "@003@";
+	$local1 = sub2010(307, "ハイポリ", 0, $global43, 0, $param0, $global41);
+	$local1 = sub2010(306, "ハイポリ", 0);
+"@002@":
+"@003@":
+	$local1 = sub2010(3, $global36, 1, $object0, $object1, $object2, $object3, $object4);
+	if not $local1 goto "@004@";
+	
+	// Utilisation également ici pour le second modèle (ハイポリ2)
+	$local3 = GetEquivalentUniform<25>($object4, $global46);
+	
+	$local2 = $global42 != $local3;
+	$local1 = $local2 or $global45;
+	if not $local1 goto "@005@";
+	$local1 = sub2010(307, "ハイポリ2", 0, $object0, 1, $param0, $local3);
+	$local1 = sub2010(306, "ハイポリ2", 0);
+	$global42 = $local3;
+"@005@":
+	goto "@006@";
+"@004@":
+	$local1 = $global42 != $global41;
+	if not $local1 goto "@007@";
+	$local1 = sub2010(307, "ハイポリ2", 0, $global44, 1, $param0, $global41);
+	$local1 = sub2010(306, "ハイポリ2", 0);
+	$global42 = $global41;
+"@006@":
+"@007@":
+	$global45 = 0;
+}
+
+CheckCharaModelActv()
+{
+	$local4 = sub2010(305, "ハイポリ");
+	$local2 = not $local4;
+	$local4 = sub2010(305, "ハイポリ2");
+	$local3 = not $local4;
+	$local1 = $local2 and $local3;
+	if not $local1 goto "@000@";
+	$local1 = sub2010(306, "ハイポリ", 1);
+	$local1 = sub2010(306, "ハイポリ2", 1);
+"@000@":
+}
+
+SetEquipUniformIcon()
+{
+	$local2 = $global40 >= $global38;
+	$local5 = $global38 + 15;
+	$local3 = $global40 < $local5;
+	$local1 = $local2 and $local3;
+	if not $local1 goto "@000@";
+	$local1 = $global40 - $global38;
+	$object0 = $local1 % 5;
+	$local1 = $global40 - $global38;
+	$object1 = $local1 / 5;
+	$object2 = 32f * $object0;
+	$object3 = 32f * $object1;
+	$local1 = set_element_offset("SUB_UNI_EQUIP_CURSOR", $object2, $object3);
+	$local1 = set_element_offset("SUB_UNI_EQUIP_ICON", $object2, $object3);
+	$local1 = set_element_visibility("SUB_UNI_EQUIP_CURSOR", 1);
+	$local1 = set_element_visibility("SUB_UNI_EQUIP_ICON", 1);
+	goto "@001@";
+"@000@":
+	$local1 = set_element_visibility("SUB_UNI_EQUIP_CURSOR", 0);
+	$local1 = set_element_visibility("SUB_UNI_EQUIP_ICON", 0);
+"@001@":
+}
+
+MakeMsg()
+{
+	$local1 = sub2010(432);
+	$local1 = sub2010(5, $global36, $object0);
+	$local1 = sub2010(434, 0, $object0);
+	$object1 = "";
+	$local1 = sub2010(436, "sysmes-uniform-0001", 0, $object1);
+	$local1 = sub2010(430, "SUB_CONFIRM_STR", $object1, 0, 1, 256, 1, 1);
+}
